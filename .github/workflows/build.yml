@@ -23,7 +23,27 @@ jobs:
               "project_id": "placeholder",
               "storage_bucket": "placeholder.appspot.com"
             },
-            "client": [],
+            "client": [
+              {
+                "client_info": {
+                  "mobilesdk_app_id": "1:0:android:0",
+                  "android_client_info": {
+                    "package_name": "com.aistudio.ironclash.vqkme"
+                  }
+                },
+                "oauth_client": [],
+                "api_key": [
+                  {
+                    "current_key": "placeholder"
+                  }
+                ],
+                "services": {
+                  "appinvite_service": {
+                    "other_platform_oauth_client": []
+                  }
+                }
+              }
+            ],
             "configuration_version": "1"
           }
           EOF
