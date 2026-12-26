@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">IronClash</string>
+    <string name="cd_arena_hero">IronClash industrial car combat arena</string>
+    <string name="cd_vehicle_preview">3D rotating combat vehicle preview</string>
+    <string name="cd_pause">Pause match</string>
+    <string name="cd_fire">Fire weapon</string>
+    <string name="cd_boost">Activate nitro boost</string>
+    <string name="cd_drift">Handbrake drift</string>
+    <string name="cd_special">Deploy special ability</string>
+    <string name="cd_copy_code">Copy 6-digit room code</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_mute">Toggle audio</string>
+    <string name="ray_tracing_note">Real-time GLSL ray-marched specular reflections &amp; wet-surface bounce lighting</string>
+    <string name="turn_note">PeerJS signaling via wss://0.peerjs.com with Google STUN. Optional TURN credentials can be configured in Settings for strict symmetric-NAT networks.</string>
+</resources>
