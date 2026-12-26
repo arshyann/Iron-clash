@@ -13,6 +13,20 @@ jobs:
           distribution: temurin
           java-version: "17"
       - run: chmod +x gradlew
+      - name: Add placeholder google-services.json
+        run: |
+          mkdir -p app
+          cat << 'EOF' > app/google-services.json
+          {
+            "project_info": {
+              "project_number": "0",
+              "project_id": "placeholder",
+              "storage_bucket": "placeholder.appspot.com"
+            },
+            "client": [],
+            "configuration_version": "1"
+          }
+          EOF
       - run: ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
         with:
